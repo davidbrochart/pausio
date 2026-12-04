@@ -1,0 +1,20 @@
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14"]
+build-backend = "uv_build"
+
+[project]
+name = "pausio"
+version = "0.1.0"
+description = "Cooperative task pausing for AnyIO"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["anyio>=4.14"]
+
+[project.optional-dependencies]
+test = ["pytest", "trio"]
+
+[tool.uv.build-backend]
+module-root = ""
+source-include = ["tests/**"]
